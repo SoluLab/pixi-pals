@@ -8,8 +8,8 @@
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {
-    "start": "node init && nx serve",
-    "build": "node init && nx build",
+    "start": "nx serve",
+    "build": "nx build",
     "test": "nx test",
     "postinstall": "ngcc --properties es2015 browser module main"
   },
